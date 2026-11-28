@@ -4,7 +4,7 @@ This repository is used for managing my doctoral dissertation project.
 
 ## Citation
 
-Inaba, M. (2026). *Evolution of Cooperation under Environmental Variability* [Doctoral dissertation, University of Tsukuba]. (DOI will be assigned)
+Inaba, M. (2026). *Evolution of Cooperation under Environmental Variability* [Doctoral dissertation, University of Tsukuba]. http://hdl.handle.net/2241/0002022641
 
 ## File Structure
 
